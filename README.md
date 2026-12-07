@@ -1,3 +1,5 @@
+> **© 2026 Hitha Kishore. All rights reserved.** Shared for portfolio viewing only. No copying, reuse or derivative work without written permission. See [LICENSE](LICENSE).
+
 <p align="center"><img src="docs/brand/logo.svg" alt="SalesLore" width="340"></p>
 
 <p align="center"><b>Your best sellers' knowledge. Never lost.</b></p>
@@ -334,4 +336,4 @@ More in [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
 
 ## License
 
-[Apache 2.0](LICENSE) © 2026 Hitha Kishore
+© 2026 Hitha Kishore. All rights reserved. This repository is shared for portfolio viewing only; no permission is granted to copy, modify, distribute or use it without written consent. See [LICENSE](LICENSE). Versions published before December 7, 2026 were released under Apache 2.0.
